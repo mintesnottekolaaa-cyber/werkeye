@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>yene ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="loading-screen">
+    <h1>❤️ werke ❤️</h1>
+    <p>የfikr ትዝታችን...</p>
+    <button id="start-btn">ጉዞውን ጀምር ✨</button>
+  </div>
+
+  <div id="canvas-container"></div>
+
+  <header>
+    <h1> werke ❤️</h1>
+    <p>le werk — የfikr ትዝታ</p>
+  </header>
+
+  <nav>
+  <button class="control" data-panel="memories">Memories</button>
+  <button class="control" data-panel="message">Message</button>
+  <button class="control" data-panel="music">Our Songs</button>
+</nav>
+
+  <main id="content-panel">
+    <button id="close-panel">✕</button>
+    <div id="panel-content"></div>
+  </main>
+
+  <audio id="audio-player" controls></audio>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
